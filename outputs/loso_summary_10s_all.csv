@@ -1,0 +1,8 @@
+reduction,model,window_acc,subject_acc,sensitivity,specificity,subjects_correct
+relieff,QSVM,61.9,75.0,78.6,71.4,21/28
+relieff,SVM (same windows),63.6,71.4,71.4,71.4,20/28
+relieff,Random Forest (same windows),62.2,75.0,78.6,71.4,21/28
+relieff,SVM (all windows),63.6,71.4,71.4,71.4,20/28
+relieff,Random Forest (all windows),62.2,75.0,78.6,71.4,21/28
+relieff,SVM (all features),66.3,78.6,85.7,71.4,22/28
+relieff,Random Forest (all features),54.6,57.1,71.4,42.9,16/28

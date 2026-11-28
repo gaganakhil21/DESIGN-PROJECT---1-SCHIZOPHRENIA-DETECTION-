@@ -1,0 +1,8 @@
+reduction,model,window_acc,subject_acc,sensitivity,specificity,subjects_correct
+mrmr,QSVM,49.9,50.0,64.3,35.7,14/28
+mrmr,SVM (same windows),52.6,57.1,64.3,50.0,16/28
+mrmr,Random Forest (same windows),54.1,64.3,71.4,57.1,18/28
+mrmr,SVM (all windows),55.6,50.0,57.1,42.9,14/28
+mrmr,Random Forest (all windows),58.6,64.3,71.4,57.1,18/28
+mrmr,SVM (all features),67.8,75.0,85.7,64.3,21/28
+mrmr,Random Forest (all features),57.4,53.6,71.4,35.7,15/28

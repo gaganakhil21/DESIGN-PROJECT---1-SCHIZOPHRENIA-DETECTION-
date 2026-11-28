@@ -1,0 +1,197 @@
+model,subject,true,n_windows,window_acc,frac_pred_SZ,subject_pred
+QSVM,h01,0,50,0.64,0.36,0
+SVM (same windows),h01,0,50,0.64,0.36,0
+Random Forest (same windows),h01,0,50,0.64,0.36,0
+SVM (all windows),h01,0,50,0.64,0.36,0
+Random Forest (all windows),h01,0,50,0.64,0.36,0
+SVM (all features),h01,0,50,0.58,0.42,0
+Random Forest (all features),h01,0,50,0.44,0.56,1
+QSVM,h02,0,50,0.84,0.16,0
+SVM (same windows),h02,0,50,0.92,0.08,0
+Random Forest (same windows),h02,0,50,0.62,0.38,0
+SVM (all windows),h02,0,50,0.92,0.08,0
+Random Forest (all windows),h02,0,50,0.62,0.38,0
+SVM (all features),h02,0,50,0.94,0.06,0
+Random Forest (all features),h02,0,50,0.14,0.86,1
+QSVM,h03,0,50,0.58,0.42,0
+SVM (same windows),h03,0,50,0.6,0.4,0
+Random Forest (same windows),h03,0,50,0.62,0.38,0
+SVM (all windows),h03,0,50,0.6,0.4,0
+Random Forest (all windows),h03,0,50,0.62,0.38,0
+SVM (all features),h03,0,50,0.68,0.32,0
+Random Forest (all features),h03,0,50,0.66,0.34,0
+QSVM,h04,0,50,0.82,0.18,0
+SVM (same windows),h04,0,50,0.94,0.06,0
+Random Forest (same windows),h04,0,50,0.84,0.16,0
+SVM (all windows),h04,0,50,0.94,0.06,0
+Random Forest (all windows),h04,0,50,0.84,0.16,0
+SVM (all features),h04,0,50,0.92,0.08,0
+Random Forest (all features),h04,0,50,0.76,0.24,0
+QSVM,h05,0,50,0.72,0.28,0
+SVM (same windows),h05,0,50,0.94,0.06,0
+Random Forest (same windows),h05,0,50,0.78,0.22,0
+SVM (all windows),h05,0,50,0.94,0.06,0
+Random Forest (all windows),h05,0,50,0.78,0.22,0
+SVM (all features),h05,0,50,0.5,0.5,0
+Random Forest (all features),h05,0,50,0.24,0.76,1
+QSVM,h06,0,50,0.8,0.2,0
+SVM (same windows),h06,0,50,0.96,0.04,0
+Random Forest (same windows),h06,0,50,0.92,0.08,0
+SVM (all windows),h06,0,50,0.96,0.04,0
+Random Forest (all windows),h06,0,50,0.92,0.08,0
+SVM (all features),h06,0,50,0.74,0.26,0
+Random Forest (all features),h06,0,50,0.3,0.7,1
+QSVM,h07,0,50,0.14,0.86,1
+SVM (same windows),h07,0,50,0.06,0.94,1
+Random Forest (same windows),h07,0,50,0.1,0.9,1
+SVM (all windows),h07,0,50,0.06,0.94,1
+Random Forest (all windows),h07,0,50,0.1,0.9,1
+SVM (all features),h07,0,50,0.08,0.92,1
+Random Forest (all features),h07,0,50,0.06,0.94,1
+QSVM,h08,0,50,0.74,0.26,0
+SVM (same windows),h08,0,50,0.92,0.08,0
+Random Forest (same windows),h08,0,50,0.82,0.18,0
+SVM (all windows),h08,0,50,0.92,0.08,0
+Random Forest (all windows),h08,0,50,0.82,0.18,0
+SVM (all features),h08,0,50,0.9,0.1,0
+Random Forest (all features),h08,0,50,0.68,0.32,0
+QSVM,h09,0,50,0.06,0.94,1
+SVM (same windows),h09,0,50,0.02,0.98,1
+Random Forest (same windows),h09,0,50,0.06,0.94,1
+SVM (all windows),h09,0,50,0.02,0.98,1
+Random Forest (all windows),h09,0,50,0.06,0.94,1
+SVM (all features),h09,0,50,0.18,0.82,1
+Random Forest (all features),h09,0,50,0.18,0.82,1
+QSVM,h10,0,50,0.16,0.84,1
+SVM (same windows),h10,0,50,0.06,0.94,1
+Random Forest (same windows),h10,0,50,0.2,0.8,1
+SVM (all windows),h10,0,50,0.06,0.94,1
+Random Forest (all windows),h10,0,50,0.2,0.8,1
+SVM (all features),h10,0,50,0.3,0.7,1
+Random Forest (all features),h10,0,50,0.3,0.7,1
+QSVM,h11,0,50,0.74,0.26,0
+SVM (same windows),h11,0,50,0.94,0.06,0
+Random Forest (same windows),h11,0,50,0.78,0.22,0
+SVM (all windows),h11,0,50,0.94,0.06,0
+Random Forest (all windows),h11,0,50,0.78,0.22,0
+SVM (all features),h11,0,50,0.78,0.22,0
+Random Forest (all features),h11,0,50,0.7,0.3,0
+QSVM,h12,0,50,0.34,0.66,1
+SVM (same windows),h12,0,50,0.3,0.7,1
+Random Forest (same windows),h12,0,50,0.32,0.68,1
+SVM (all windows),h12,0,50,0.3,0.7,1
+Random Forest (all windows),h12,0,50,0.32,0.68,1
+SVM (all features),h12,0,50,0.2,0.8,1
+Random Forest (all features),h12,0,50,0.3,0.7,1
+QSVM,h13,0,50,0.96,0.04,0
+SVM (same windows),h13,0,50,0.92,0.08,0
+Random Forest (same windows),h13,0,50,0.92,0.08,0
+SVM (all windows),h13,0,50,0.92,0.08,0
+Random Forest (all windows),h13,0,50,0.92,0.08,0
+SVM (all features),h13,0,50,0.82,0.18,0
+Random Forest (all features),h13,0,50,0.9,0.1,0
+QSVM,h14,0,50,0.84,0.16,0
+SVM (same windows),h14,0,50,0.92,0.08,0
+Random Forest (same windows),h14,0,50,0.92,0.08,0
+SVM (all windows),h14,0,50,0.92,0.08,0
+Random Forest (all windows),h14,0,50,0.92,0.08,0
+SVM (all features),h14,0,50,0.92,0.08,0
+Random Forest (all features),h14,0,50,0.72,0.28,0
+QSVM,s01,1,50,0.9,0.9,1
+SVM (same windows),s01,1,50,0.94,0.94,1
+Random Forest (same windows),s01,1,50,0.92,0.92,1
+SVM (all windows),s01,1,50,0.94,0.94,1
+Random Forest (all windows),s01,1,50,0.92,0.92,1
+SVM (all features),s01,1,50,0.9,0.9,1
+Random Forest (all features),s01,1,50,0.94,0.94,1
+QSVM,s02,1,50,0.72,0.72,1
+SVM (same windows),s02,1,50,0.7,0.7,1
+Random Forest (same windows),s02,1,50,0.74,0.74,1
+SVM (all windows),s02,1,50,0.7,0.7,1
+Random Forest (all windows),s02,1,50,0.74,0.74,1
+SVM (all features),s02,1,50,0.94,0.94,1
+Random Forest (all features),s02,1,50,0.92,0.92,1
+QSVM,s03,1,50,0.8,0.8,1
+SVM (same windows),s03,1,50,1.0,1.0,1
+Random Forest (same windows),s03,1,50,0.88,0.88,1
+SVM (all windows),s03,1,50,1.0,1.0,1
+Random Forest (all windows),s03,1,50,0.88,0.88,1
+SVM (all features),s03,1,50,0.9,0.9,1
+Random Forest (all features),s03,1,50,0.7,0.7,1
+QSVM,s04,1,50,0.48,0.48,0
+SVM (same windows),s04,1,50,0.4,0.4,0
+Random Forest (same windows),s04,1,50,0.54,0.54,1
+SVM (all windows),s04,1,50,0.4,0.4,0
+Random Forest (all windows),s04,1,50,0.54,0.54,1
+SVM (all features),s04,1,50,0.74,0.74,1
+Random Forest (all features),s04,1,50,0.82,0.82,1
+QSVM,s05,1,50,0.82,0.82,1
+SVM (same windows),s05,1,50,0.84,0.84,1
+Random Forest (same windows),s05,1,50,0.84,0.84,1
+SVM (all windows),s05,1,50,0.84,0.84,1
+Random Forest (all windows),s05,1,50,0.84,0.84,1
+SVM (all features),s05,1,50,0.92,0.92,1
+Random Forest (all features),s05,1,50,0.8,0.8,1
+QSVM,s06,1,50,0.72,0.72,1
+SVM (same windows),s06,1,50,0.68,0.68,1
+Random Forest (same windows),s06,1,50,0.74,0.74,1
+SVM (all windows),s06,1,50,0.68,0.68,1
+Random Forest (all windows),s06,1,50,0.74,0.74,1
+SVM (all features),s06,1,50,0.82,0.82,1
+Random Forest (all features),s06,1,50,0.76,0.76,1
+QSVM,s07,1,50,0.72,0.72,1
+SVM (same windows),s07,1,50,0.82,0.82,1
+Random Forest (same windows),s07,1,50,0.78,0.78,1
+SVM (all windows),s07,1,50,0.82,0.82,1
+Random Forest (all windows),s07,1,50,0.78,0.78,1
+SVM (all features),s07,1,50,0.94,0.94,1
+Random Forest (all features),s07,1,50,0.96,0.96,1
+QSVM,s08,1,50,0.7,0.7,1
+SVM (same windows),s08,1,50,0.62,0.62,1
+Random Forest (same windows),s08,1,50,0.76,0.76,1
+SVM (all windows),s08,1,50,0.62,0.62,1
+Random Forest (all windows),s08,1,50,0.76,0.76,1
+SVM (all features),s08,1,50,0.9,0.9,1
+Random Forest (all features),s08,1,50,0.8,0.8,1
+QSVM,s09,1,50,0.76,0.76,1
+SVM (same windows),s09,1,50,0.8,0.8,1
+Random Forest (same windows),s09,1,50,0.7,0.7,1
+SVM (all windows),s09,1,50,0.8,0.8,1
+Random Forest (all windows),s09,1,50,0.7,0.7,1
+SVM (all features),s09,1,50,0.86,0.86,1
+Random Forest (all features),s09,1,50,0.86,0.86,1
+QSVM,s10,1,50,0.76,0.76,1
+SVM (same windows),s10,1,50,0.56,0.56,1
+Random Forest (same windows),s10,1,50,0.66,0.66,1
+SVM (all windows),s10,1,50,0.56,0.56,1
+Random Forest (all windows),s10,1,50,0.66,0.66,1
+SVM (all features),s10,1,50,0.56,0.56,1
+Random Forest (all features),s10,1,50,0.18,0.18,0
+QSVM,s11,1,50,0.54,0.54,1
+SVM (same windows),s11,1,50,0.48,0.48,0
+Random Forest (same windows),s11,1,50,0.46,0.46,0
+SVM (all windows),s11,1,50,0.48,0.48,0
+Random Forest (all windows),s11,1,50,0.46,0.46,0
+SVM (all features),s11,1,50,0.58,0.58,1
+Random Forest (all features),s11,1,50,0.38,0.38,0
+QSVM,s12,1,50,0.24,0.24,0
+SVM (same windows),s12,1,50,0.12,0.12,0
+Random Forest (same windows),s12,1,50,0.16,0.16,0
+SVM (all windows),s12,1,50,0.12,0.12,0
+Random Forest (all windows),s12,1,50,0.16,0.16,0
+SVM (all features),s12,1,50,0.12,0.12,0
+Random Forest (all features),s12,1,50,0.14,0.14,0
+QSVM,s13,1,50,0.1,0.1,0
+SVM (same windows),s13,1,50,0.1,0.1,0
+Random Forest (same windows),s13,1,50,0.04,0.04,0
+SVM (all windows),s13,1,50,0.1,0.1,0
+Random Forest (all windows),s13,1,50,0.04,0.04,0
+SVM (all features),s13,1,50,0.14,0.14,0
+Random Forest (all features),s13,1,50,0.06,0.06,0
+QSVM,s14,1,50,0.7,0.7,1
+SVM (same windows),s14,1,50,0.6,0.6,1
+Random Forest (same windows),s14,1,50,0.66,0.66,1
+SVM (all windows),s14,1,50,0.6,0.6,1
+Random Forest (all windows),s14,1,50,0.66,0.66,1
+SVM (all features),s14,1,50,0.7,0.7,1
+Random Forest (all features),s14,1,50,0.6,0.6,1

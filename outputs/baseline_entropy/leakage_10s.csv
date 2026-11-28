@@ -1,0 +1,3 @@
+check,accuracy
+random window split (wrong: leaks subjects),80.1
+leave-one-subject-out (right),63.6

@@ -1,0 +1,8 @@
+reduction,model,window_acc,subject_acc,sensitivity,specificity,subjects_correct
+pca,QSVM,54.1,67.9,71.4,64.3,19/28
+pca,SVM (same windows),54.4,57.1,64.3,50.0,16/28
+pca,Random Forest (same windows),55.4,67.9,78.6,57.1,19/28
+pca,SVM (all windows),50.7,50.0,50.0,50.0,14/28
+pca,Random Forest (all windows),52.3,53.6,64.3,42.9,15/28
+pca,SVM (all features),66.3,78.6,85.7,71.4,22/28
+pca,Random Forest (all features),54.6,57.1,71.4,42.9,16/28

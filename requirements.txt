@@ -1,0 +1,15 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+joblib
+mne
+qiskit
+pylatexenc
+streamlit
+edfio
+fastapi
+uvicorn
+python-multipart
+h5py

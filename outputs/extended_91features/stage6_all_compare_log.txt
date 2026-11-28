@@ -1,0 +1,123 @@
+Window 10 s | 28 subjects | 1400 windows total, 700 used by the quantum model | 6 features/qubits
+
+=== feature selection: relieff (redone inside every round, on the training subjects only) ===
+  [ 1/28] held out h01: QSVM 0.48 | SVM-s 0.44 | RF-s 0.40 | SVM-a 0.36 | RF-a 0.48 | SVM-f 0.68 | RF-f 0.36 | 4s
+  [ 2/28] held out h02: QSVM 0.68 | SVM-s 1.00 | RF-s 0.84 | SVM-a 0.90 | RF-a 0.74 | SVM-f 0.92 | RF-f 0.40 | 8s
+  [ 3/28] held out h03: QSVM 0.52 | SVM-s 0.68 | RF-s 0.76 | SVM-a 0.64 | RF-a 0.64 | SVM-f 0.80 | RF-f 0.76 | 12s
+  [ 4/28] held out h04: QSVM 0.92 | SVM-s 1.00 | RF-s 0.96 | SVM-a 1.00 | RF-a 0.94 | SVM-f 1.00 | RF-f 1.00 | 15s
+  [ 5/28] held out h05: QSVM 0.52 | SVM-s 0.60 | RF-s 0.20 | SVM-a 0.48 | RF-a 0.22 | SVM-f 0.60 | RF-f 0.20 | 20s
+  [ 6/28] held out h06: QSVM 0.68 | SVM-s 0.48 | RF-s 0.32 | SVM-a 0.80 | RF-a 0.32 | SVM-f 0.74 | RF-f 0.24 | 23s
+  [ 7/28] held out h07: QSVM 0.44 | SVM-s 0.28 | RF-s 0.16 | SVM-a 0.30 | RF-a 0.16 | SVM-f 0.28 | RF-f 0.34 | 27s
+  [ 8/28] held out h08: QSVM 0.88 | SVM-s 0.96 | RF-s 0.96 | SVM-a 0.98 | RF-a 0.96 | SVM-f 0.84 | RF-f 0.94 | 32s
+  [ 9/28] held out h09: QSVM 0.00 | SVM-s 0.00 | RF-s 0.00 | SVM-a 0.00 | RF-a 0.00 | SVM-f 0.00 | RF-f 0.00 | 36s
+  [10/28] held out h10: QSVM 0.00 | SVM-s 0.00 | RF-s 0.00 | SVM-a 0.00 | RF-a 0.00 | SVM-f 0.00 | RF-f 0.00 | 40s
+  [11/28] held out h11: QSVM 0.04 | SVM-s 0.00 | RF-s 0.08 | SVM-a 0.22 | RF-a 0.20 | SVM-f 0.40 | RF-f 0.38 | 44s
+  [12/28] held out h12: QSVM 0.24 | SVM-s 0.48 | RF-s 0.48 | SVM-a 0.60 | RF-a 0.50 | SVM-f 0.40 | RF-f 0.56 | 48s
+  [13/28] held out h13: QSVM 0.84 | SVM-s 1.00 | RF-s 0.96 | SVM-a 0.90 | RF-a 0.88 | SVM-f 0.98 | RF-f 0.98 | 52s
+  [14/28] held out h14: QSVM 0.24 | SVM-s 0.40 | RF-s 0.16 | SVM-a 0.12 | RF-a 0.16 | SVM-f 0.86 | RF-f 0.44 | 56s
+  [15/28] held out s01: QSVM 0.76 | SVM-s 0.76 | RF-s 0.76 | SVM-a 0.74 | RF-a 0.68 | SVM-f 0.84 | RF-f 0.92 | 60s
+  [16/28] held out s02: QSVM 0.48 | SVM-s 0.60 | RF-s 0.52 | SVM-a 0.62 | RF-a 0.64 | SVM-f 1.00 | RF-f 0.86 | 64s
+  [17/28] held out s03: QSVM 0.40 | SVM-s 0.28 | RF-s 0.28 | SVM-a 0.34 | RF-a 0.38 | SVM-f 0.92 | RF-f 0.64 | 68s
+  [18/28] held out s04: QSVM 0.44 | SVM-s 0.48 | RF-s 0.40 | SVM-a 0.84 | RF-a 0.86 | SVM-f 0.96 | RF-f 0.94 | 72s
+  [19/28] held out s05: QSVM 0.68 | SVM-s 0.68 | RF-s 0.64 | SVM-a 0.36 | RF-a 0.26 | SVM-f 1.00 | RF-f 1.00 | 76s
+  [20/28] held out s06: QSVM 0.84 | SVM-s 0.72 | RF-s 0.68 | SVM-a 0.46 | RF-a 0.44 | SVM-f 0.56 | RF-f 0.68 | 80s
+  [21/28] held out s07: QSVM 0.52 | SVM-s 0.28 | RF-s 0.28 | SVM-a 0.40 | RF-a 0.40 | SVM-f 1.00 | RF-f 0.96 | 84s
+  [22/28] held out s08: QSVM 0.68 | SVM-s 0.68 | RF-s 0.88 | SVM-a 0.80 | RF-a 0.84 | SVM-f 0.66 | RF-f 0.72 | 88s
+  [23/28] held out s09: QSVM 0.64 | SVM-s 0.64 | RF-s 0.68 | SVM-a 0.34 | RF-a 0.42 | SVM-f 0.94 | RF-f 0.92 | 92s
+  [24/28] held out s10: QSVM 0.72 | SVM-s 0.56 | RF-s 0.80 | SVM-a 0.78 | RF-a 0.74 | SVM-f 0.14 | RF-f 0.12 | 97s
+  [25/28] held out s11: QSVM 0.92 | SVM-s 0.72 | RF-s 0.76 | SVM-a 0.72 | RF-a 0.62 | SVM-f 0.76 | RF-f 0.58 | 101s
+  [26/28] held out s12: QSVM 0.44 | SVM-s 0.48 | RF-s 0.52 | SVM-a 0.84 | RF-a 0.74 | SVM-f 0.68 | RF-f 0.48 | 104s
+  [27/28] held out s13: QSVM 0.44 | SVM-s 0.16 | RF-s 0.16 | SVM-a 0.26 | RF-a 0.18 | SVM-f 0.24 | RF-f 0.20 | 108s
+  [28/28] held out s14: QSVM 0.48 | SVM-s 0.52 | RF-s 0.48 | SVM-a 0.54 | RF-a 0.54 | SVM-f 0.78 | RF-f 0.46 | 112s
+
+                       model  window_acc  subject_acc  sensitivity  specificity subjects_correct
+                        QSVM        53.3         53.6         57.1         50.0            15/28
+          SVM (same windows)        53.1         53.6         64.3         42.9            15/28
+Random Forest (same windows)        50.4         50.0         64.3         35.7            14/28
+           SVM (all windows)        54.8         53.6         57.1         50.0            15/28
+ Random Forest (all windows)        49.8         50.0         57.1         42.9            14/28
+          SVM (all features)        67.8         75.0         85.7         64.3            21/28
+Random Forest (all features)        57.4         53.6         71.4         35.7            15/28
+
+=== feature selection: mrmr (redone inside every round, on the training subjects only) ===
+  [ 1/28] held out h01: QSVM 0.40 | SVM-s 0.56 | RF-s 0.60 | SVM-a 0.70 | RF-a 0.82 | SVM-f 0.68 | RF-f 0.36 | 3s
+  [ 2/28] held out h02: QSVM 0.24 | SVM-s 0.40 | RF-s 0.24 | SVM-a 0.40 | RF-a 0.46 | SVM-f 0.92 | RF-f 0.40 | 7s
+  [ 3/28] held out h03: QSVM 0.60 | SVM-s 0.60 | RF-s 0.56 | SVM-a 0.62 | RF-a 0.54 | SVM-f 0.80 | RF-f 0.76 | 11s
+  [ 4/28] held out h04: QSVM 0.92 | SVM-s 1.00 | RF-s 1.00 | SVM-a 1.00 | RF-a 1.00 | SVM-f 1.00 | RF-f 1.00 | 14s
+  [ 5/28] held out h05: QSVM 0.16 | SVM-s 0.24 | RF-s 0.12 | SVM-a 0.20 | RF-a 0.22 | SVM-f 0.60 | RF-f 0.20 | 18s
+  [ 6/28] held out h06: QSVM 0.24 | SVM-s 0.24 | RF-s 0.20 | SVM-a 0.16 | RF-a 0.26 | SVM-f 0.74 | RF-f 0.24 | 21s
+  [ 7/28] held out h07: QSVM 0.24 | SVM-s 0.44 | RF-s 0.84 | SVM-a 0.38 | RF-a 0.54 | SVM-f 0.28 | RF-f 0.34 | 25s
+  [ 8/28] held out h08: QSVM 0.80 | SVM-s 0.76 | RF-s 0.72 | SVM-a 0.94 | RF-a 0.90 | SVM-f 0.84 | RF-f 0.94 | 29s
+  [ 9/28] held out h09: QSVM 0.08 | SVM-s 0.00 | RF-s 0.12 | SVM-a 0.04 | RF-a 0.10 | SVM-f 0.00 | RF-f 0.00 | 32s
+  [10/28] held out h10: QSVM 0.00 | SVM-s 0.12 | RF-s 0.04 | SVM-a 0.74 | RF-a 0.22 | SVM-f 0.00 | RF-f 0.00 | 36s
+  [11/28] held out h11: QSVM 0.48 | SVM-s 0.52 | RF-s 0.64 | SVM-a 0.26 | RF-a 0.54 | SVM-f 0.40 | RF-f 0.38 | 39s
+  [12/28] held out h12: QSVM 0.72 | SVM-s 0.68 | RF-s 0.80 | SVM-a 0.46 | RF-a 0.58 | SVM-f 0.40 | RF-f 0.56 | 43s
+  [13/28] held out h13: QSVM 0.96 | SVM-s 1.00 | RF-s 1.00 | SVM-a 1.00 | RF-a 0.98 | SVM-f 0.98 | RF-f 0.98 | 47s
+  [14/28] held out h14: QSVM 0.16 | SVM-s 0.16 | RF-s 0.12 | SVM-a 0.24 | RF-a 0.44 | SVM-f 0.86 | RF-f 0.44 | 51s
+  [15/28] held out s01: QSVM 0.88 | SVM-s 0.84 | RF-s 0.76 | SVM-a 0.92 | RF-a 0.88 | SVM-f 0.84 | RF-f 0.92 | 54s
+  [16/28] held out s02: QSVM 0.80 | SVM-s 0.80 | RF-s 0.68 | SVM-a 0.76 | RF-a 0.76 | SVM-f 1.00 | RF-f 0.86 | 58s
+  [17/28] held out s03: QSVM 0.48 | SVM-s 0.56 | RF-s 0.52 | SVM-a 0.62 | RF-a 0.62 | SVM-f 0.92 | RF-f 0.64 | 61s
+  [18/28] held out s04: QSVM 0.52 | SVM-s 0.56 | RF-s 0.52 | SVM-a 0.52 | RF-a 0.64 | SVM-f 0.96 | RF-f 0.94 | 65s
+  [19/28] held out s05: QSVM 0.88 | SVM-s 1.00 | RF-s 0.84 | SVM-a 0.96 | RF-a 0.96 | SVM-f 1.00 | RF-f 1.00 | 69s
+  [20/28] held out s06: QSVM 0.48 | SVM-s 0.44 | RF-s 0.52 | SVM-a 0.62 | RF-a 0.52 | SVM-f 0.56 | RF-f 0.68 | 72s
+  [21/28] held out s07: QSVM 0.88 | SVM-s 0.92 | RF-s 0.80 | SVM-a 0.94 | RF-a 0.92 | SVM-f 1.00 | RF-f 0.96 | 76s
+  [22/28] held out s08: QSVM 0.60 | SVM-s 0.80 | RF-s 0.80 | SVM-a 0.50 | RF-a 0.72 | SVM-f 0.66 | RF-f 0.72 | 80s
+  [23/28] held out s09: QSVM 0.88 | SVM-s 0.76 | RF-s 0.72 | SVM-a 0.94 | RF-a 0.86 | SVM-f 0.94 | RF-f 0.92 | 83s
+  [24/28] held out s10: QSVM 0.08 | SVM-s 0.08 | RF-s 0.20 | SVM-a 0.30 | RF-a 0.16 | SVM-f 0.14 | RF-f 0.12 | 87s
+  [25/28] held out s11: QSVM 0.16 | SVM-s 0.08 | RF-s 0.28 | SVM-a 0.18 | RF-a 0.32 | SVM-f 0.76 | RF-f 0.58 | 90s
+  [26/28] held out s12: QSVM 0.28 | SVM-s 0.16 | RF-s 0.40 | SVM-a 0.20 | RF-a 0.44 | SVM-f 0.68 | RF-f 0.48 | 94s
+  [27/28] held out s13: QSVM 0.52 | SVM-s 0.52 | RF-s 0.64 | SVM-a 0.48 | RF-a 0.46 | SVM-f 0.24 | RF-f 0.20 | 98s
+  [28/28] held out s14: QSVM 0.52 | SVM-s 0.48 | RF-s 0.48 | SVM-a 0.50 | RF-a 0.56 | SVM-f 0.78 | RF-f 0.46 | 101s
+
+                       model  window_acc  subject_acc  sensitivity  specificity subjects_correct
+                        QSVM        49.9         50.0         64.3         35.7            14/28
+          SVM (same windows)        52.6         57.1         64.3         50.0            16/28
+Random Forest (same windows)        54.1         64.3         71.4         57.1            18/28
+           SVM (all windows)        55.6         50.0         57.1         42.9            14/28
+ Random Forest (all windows)        58.6         64.3         71.4         57.1            18/28
+          SVM (all features)        67.8         75.0         85.7         64.3            21/28
+Random Forest (all features)        57.4         53.6         71.4         35.7            15/28
+
+=== feature selection: pca (redone inside every round, on the training subjects only) ===
+  [ 1/28] held out h01: QSVM 0.60 | SVM-s 0.52 | RF-s 0.68 | SVM-a 0.46 | RF-a 0.62 | SVM-f 0.68 | RF-f 0.36 | 3s
+  [ 2/28] held out h02: QSVM 0.08 | SVM-s 0.32 | RF-s 0.12 | SVM-a 0.32 | RF-a 0.14 | SVM-f 0.92 | RF-f 0.40 | 6s
+  [ 3/28] held out h03: QSVM 0.40 | SVM-s 0.40 | RF-s 0.40 | SVM-a 0.58 | RF-a 0.38 | SVM-f 0.80 | RF-f 0.76 | 9s
+  [ 4/28] held out h04: QSVM 0.84 | SVM-s 1.00 | RF-s 0.92 | SVM-a 1.00 | RF-a 0.90 | SVM-f 1.00 | RF-f 1.00 | 12s
+  [ 5/28] held out h05: QSVM 0.16 | SVM-s 0.40 | RF-s 0.20 | SVM-a 0.32 | RF-a 0.18 | SVM-f 0.60 | RF-f 0.20 | 15s
+  [ 6/28] held out h06: QSVM 0.72 | SVM-s 0.04 | RF-s 0.40 | SVM-a 0.06 | RF-a 0.34 | SVM-f 0.74 | RF-f 0.24 | 18s
+  [ 7/28] held out h07: QSVM 0.40 | SVM-s 0.88 | RF-s 0.88 | SVM-a 0.62 | RF-a 0.76 | SVM-f 0.28 | RF-f 0.34 | 21s
+  [ 8/28] held out h08: QSVM 0.60 | SVM-s 0.80 | RF-s 0.84 | SVM-a 0.84 | RF-a 0.64 | SVM-f 0.84 | RF-f 0.94 | 24s
+  [ 9/28] held out h09: QSVM 0.64 | SVM-s 0.40 | RF-s 0.68 | SVM-a 0.20 | RF-a 0.18 | SVM-f 0.00 | RF-f 0.00 | 27s
+  [10/28] held out h10: QSVM 0.12 | SVM-s 0.08 | RF-s 0.00 | SVM-a 0.10 | RF-a 0.02 | SVM-f 0.00 | RF-f 0.00 | 30s
+  [11/28] held out h11: QSVM 0.68 | SVM-s 0.72 | RF-s 0.44 | SVM-a 0.84 | RF-a 0.48 | SVM-f 0.40 | RF-f 0.38 | 33s
+  [12/28] held out h12: QSVM 0.40 | SVM-s 0.36 | RF-s 0.36 | SVM-a 0.48 | RF-a 0.42 | SVM-f 0.40 | RF-f 0.56 | 36s
+  [13/28] held out h13: QSVM 0.76 | SVM-s 0.92 | RF-s 0.80 | SVM-a 0.90 | RF-a 0.86 | SVM-f 0.98 | RF-f 0.98 | 39s
+  [14/28] held out h14: QSVM 0.36 | SVM-s 0.44 | RF-s 0.20 | SVM-a 0.46 | RF-a 0.22 | SVM-f 0.86 | RF-f 0.44 | 42s
+  [15/28] held out s01: QSVM 0.40 | SVM-s 0.48 | RF-s 0.68 | SVM-a 0.54 | RF-a 0.64 | SVM-f 0.84 | RF-f 0.92 | 45s
+  [16/28] held out s02: QSVM 0.76 | SVM-s 0.76 | RF-s 0.80 | SVM-a 0.80 | RF-a 0.80 | SVM-f 1.00 | RF-f 0.86 | 48s
+  [17/28] held out s03: QSVM 0.28 | SVM-s 0.40 | RF-s 0.36 | SVM-a 0.48 | RF-a 0.48 | SVM-f 0.92 | RF-f 0.64 | 51s
+  [18/28] held out s04: QSVM 0.60 | SVM-s 0.96 | RF-s 0.84 | SVM-a 0.94 | RF-a 0.88 | SVM-f 0.96 | RF-f 0.94 | 54s
+  [19/28] held out s05: QSVM 0.88 | SVM-s 0.80 | RF-s 0.84 | SVM-a 0.90 | RF-a 0.92 | SVM-f 1.00 | RF-f 1.00 | 57s
+  [20/28] held out s06: QSVM 0.32 | SVM-s 0.44 | RF-s 0.52 | SVM-a 0.66 | RF-a 0.64 | SVM-f 0.56 | RF-f 0.68 | 60s
+  [21/28] held out s07: QSVM 0.76 | SVM-s 0.92 | RF-s 0.84 | SVM-a 0.92 | RF-a 0.86 | SVM-f 1.00 | RF-f 0.96 | 63s
+  [22/28] held out s08: QSVM 0.64 | SVM-s 0.56 | RF-s 0.76 | SVM-a 0.66 | RF-a 0.76 | SVM-f 0.66 | RF-f 0.72 | 66s
+  [23/28] held out s09: QSVM 0.56 | SVM-s 0.40 | RF-s 0.72 | SVM-a 0.54 | RF-a 0.50 | SVM-f 0.94 | RF-f 0.92 | 69s
+  [24/28] held out s10: QSVM 0.36 | SVM-s 0.08 | RF-s 0.16 | SVM-a 0.12 | RF-a 0.46 | SVM-f 0.14 | RF-f 0.12 | 72s
+  [25/28] held out s11: QSVM 0.12 | SVM-s 0.20 | RF-s 0.32 | SVM-a 0.08 | RF-a 0.20 | SVM-f 0.76 | RF-f 0.58 | 75s
+  [26/28] held out s12: QSVM 0.20 | SVM-s 0.36 | RF-s 0.32 | SVM-a 0.44 | RF-a 0.48 | SVM-f 0.68 | RF-f 0.48 | 79s
+  [27/28] held out s13: QSVM 0.12 | SVM-s 0.16 | RF-s 0.04 | SVM-a 0.18 | RF-a 0.06 | SVM-f 0.24 | RF-f 0.20 | 81s
+  [28/28] held out s14: QSVM 0.80 | SVM-s 0.76 | RF-s 0.72 | SVM-a 0.66 | RF-a 0.64 | SVM-f 0.78 | RF-f 0.46 | 84s
+
+                       model  window_acc  subject_acc  sensitivity  specificity subjects_correct
+                        QSVM        48.4         50.0         50.0         50.0            14/28
+          SVM (same windows)        52.0         42.9         42.9         42.9            12/28
+Random Forest (same windows)        53.0         53.6         64.3         42.9            15/28
+           SVM (all windows)        53.9         53.6         64.3         42.9            15/28
+ Random Forest (all windows)        51.6         46.4         57.1         35.7            13/28
+          SVM (all features)        67.8         75.0         85.7         64.3            21/28
+Random Forest (all features)        57.4         53.6         71.4         35.7            15/28
+
+Leakage check (SVM): random window split 86.2% vs leave-one-subject-out 54.8%  <- why 90+ papers can be misleading
+
+Saved final model (trained on all 28 subjects) -> model_10s.joblib
+features / qubits: ['plv_gamma', 'plv_beta', 'gamma_T3', 'delta_T3', 'perm_P4', 'perm_T4']

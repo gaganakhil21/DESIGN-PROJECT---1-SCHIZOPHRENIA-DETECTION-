@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+web/dist/
+data/*.edf
+outputs/cache_entropy_*/
+.env    
+outputs/windows_*_clean.npz

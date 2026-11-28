@@ -1,0 +1,2 @@
+model,window_acc,subject_acc,sensitivity,specificity,subjects_correct
+VQC,55.6,53.6,35.7,71.4,15/28
